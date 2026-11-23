@@ -1,0 +1,6 @@
+{
+  "name": "Driver Trip Assignment System",
+  "description": "Fleet dispatch and trip assignment platform with conflict-free driver and vehicle scheduling, role-based portals, timeline views, and utilization analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
