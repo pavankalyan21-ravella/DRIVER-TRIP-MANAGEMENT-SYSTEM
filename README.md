@@ -350,8 +350,8 @@ This project is licensed under the MIT License. Add a `LICENSE` file to the repo
 ## 👤 Author
 
 **Your Name**
-GitHub: [@your-username](https://github.com/your-username)
-Email: your.email@example.com
+GitHub:https://github.com/pavankalyan21-ravella/DRIVER-TRIP-MANAGEMENT-SYSTEM 
+
 ````
 ````
 
